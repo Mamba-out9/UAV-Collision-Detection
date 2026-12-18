@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Temporary files
+*.log
+*.tmp
+
+# Large generated experiment data (optional)
