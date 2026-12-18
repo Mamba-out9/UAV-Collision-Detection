@@ -1,3 +1,5 @@
+LINK FOR THE PRESENTATION VIDEO: https://www.youtube.com/watch?v=wJ5IP4haXb8 
+
 # UAV Collision Detection Using Random Forest and PX4–Gazebo
 
 A simulation-based UAV obstacle-proximity detection project integrating **PX4 SITL**, **Gazebo**, **MAVSDK**, Python, and a scikit-learn Random Forest classifier. The repository contains the experimental datasets, trained models, Gazebo/PX4 data-collection scripts, live inference scripts, and evaluation outputs.
